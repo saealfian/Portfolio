@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowUpRight, Clock } from "lucide-react";
-import uangkuImage from "../../Uangku.png";
+import uangkuImage from "../../UangKu.png";
 import kopiSoreImage from "../../KopiSore.png";
 import { PROJECTS, type ProjectItem } from "@/data/portfolio";
 import { Reveal } from "@/components/Reveal";

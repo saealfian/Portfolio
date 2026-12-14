@@ -224,7 +224,7 @@ Website dinyatakan selesai apabila:
 
 - **Arsitektur Aktif:** Next.js (App Router) + TypeScript + Tailwind CSS (Static Portfolio, tanpa backend/database).
 - **Sumber Data Terpusat:** `src/data/portfolio.ts` menyimpan profil, daftar keahlian (tanpa persentase), daftar proyek, dan tautan kontak.
-- **Aset Profil & Proyek:** `foto.png` diimpor pada `HeroSection` (tanpa kartu kode mengambang yang menutupi foto); `Uangku.png` dan `KopiSore.png` diimpor pada `ProjectsSection` sebagai thumbnail proyek.
+- **Aset Profil & Proyek:** `foto.png` diimpor pada `HeroSection` (tanpa kartu kode mengambang yang menutupi foto); `UangKu.png` dan `KopiSore.png` diimpor pada `ProjectsSection` sebagai thumbnail proyek.
 - **Aturan Aktif:**
   - Bahasa Indonesia penuh di seluruh UI.
   - Tidak ada statistik pengalaman/klien, tidak ada persentase skill, tidak ada testimonial, tidak ada Instagram, dan tidak ada CTA Download CV.
